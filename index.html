@@ -3,613 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aarush Naik | Portfolio</title>
-
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-
-    <link rel="icon" type="image/png" href="/favicon.png"  />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+    <title>Aarush Naik</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
-
 <body>
-    <header class="nav-wrapper" id="home">
-        
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="nav-links">
-                    <a href="#home" class="nav-item" data-tooltip="Home"><i data-lucide="home"></i></a>
-                    <a href="#projects" class="nav-item" data-tooltip="Projects"><i data-lucide="terminal"></i></a>
-                    <a href="#certs" class="nav-item" data-tooltip="Certificates"><i data-lucide="award"></i></a>
-                    <a href="#contact" class="nav-item" data-tooltip="Contact"><i data-lucide="at-sign"></i></a>
-                </div>
+    <div class="bg-container">
+        <div class="marquee">
+            <div class="logo-strip">
+                <img src="logos/python.svg" alt="Python">
+                <img src="logos/tensorflow.svg" alt="TensorFlow">
+                <img src="logos/scikitlearn.svg" alt="Scikit-Learn">
+                <img src="logos/pandas.svg" alt="Pandas">
+                <img src="logos/numpy.svg" alt="Numpy">
             </div>
-        </nav>
-
-        
-        <div class="hero-container">
-            
-            <h1 class="hero-title">
-                
-                <div class="type-line-1 mono"><span class="cursor-text">Aarush Naik.</span></div>
-                <div class="type-line-2"><span class="fade-text">Student &#8226; AI/ML Enthusiast.</span></div>
-            </h1>
-
-            
-            
-            <p class="hero-bio">
-                Building AI and  Machine Learning projects using scikit-learn and PyTorch.
-            </p>
-
-            <div class="hero-actions">
-                <a href="#projects" class="btn-primary">View Projects</a>
-                <a href="#contact" class="btn-secondary">Contact Me</a>
+            <div class="logo-strip">
+                <img src="logos/python.svg" alt="Python">
+                <img src="logos/tensorflow.svg" alt="TensorFlow">
+                <img src="logos/scikitlearn.svg" alt="Scikit-Learn">
+                <img src="logos/pandas.svg" alt="Pandas">
+                <img src="logos/numpy.svg" alt="Numpy">
             </div>
         </div>
-    </header>
-
-
-    <main class="content-sections">
-        <section id="projects" class="section-wrapper">
+        <div class="overlay"></div>
+    </div>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html">   AARUSH.NAIK   </a></div>
             
-            
-            <h2 class="section-title">Projects.</h2>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
 
-            
-            <div class="projects-list">
-                
-                
-                <div class="project-entry">
-    
-                    <div class="project-row">
-                        <h3 class="project-name">House Price Prediction</h3>
-                        <a href="https://github.com/AarushCoding/house-prediction/tree/main" target="_blank" class="project-link">
-                            <i data-lucide="arrow-up-right"></i>
-                        </a>
-                    </div>
-                    <p class="project-desc">
-                        A Machine Learning project which is trained to predict the price of a house based on certain data like area and number of rooms.
-                    </p>
-                    <div class="project-tech mono">
-                        <span>Python</span>
-                        <span>Pandas</span>
-                        <span>Scikit-Learn</span>
-                    </div>
-                </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certificates.html">Credentials</a></li>
+            </ul>
+        </div>
+    </nav>
 
-
-                
-                <div class="project-entry">
-                    <div class="project-row">
-                        <h3 class="project-name">Customer Churn Prediction</h3>
-                        <a href="https://github.com/AarushCoding/customer-churn-prediction" target="_blank" class="project-link">
-                            <i data-lucide="arrow-up-right"></i>
-                        </a>
-                    </div>
-                    <p class="project-desc">
-                        A Machine Learning model which predicts if a customer from a telecom company will churn or not using 10 features like Data Usage and Roaming Minutes.</p>
-                    <div class="project-tech mono">
-                        <span>Python</span>
-                        <span>Pandas</span>
-                        <span>Scikit-Learn</span>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <section id="certs" class="section-wrapper">
-            <h2 class="section-title">Verified Credentials.</h2>
-
-            
-            <div class="certs-filter mono">
-                <button class="filter-btn active" onclick="filterCerts('all', event)">all</button>
-                <button class="filter-btn" onclick="filterCerts('coding', event)">coding</button>
-                <button class="filter-btn" onclick="filterCerts('maths', event)">maths</button>
-                <button class="filter-btn" onclick="filterCerts('piano', event)">piano</button>
-                <button class="filter-btn" onclick="filterCerts('theory', event)">theory</button>
-            </div>
-
-
-            
-            <div class="certs-grid">
-
-
-                
-                <div class="cert-grid-card" data-category="maths" onclick="openZoom('certificates/ukmtjmc2026.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/ukmtjmc2026.png" alt="UKMT Junior Maths Challenge">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">This is a maths challenge which promotes mathematical reasoning and thinking along with problem solving skills.</p>
-                            
-                            <span class="cert-verify-link mono" style="opacity: 0.4; pointer-events: none;">
-                                <span>NO VERIFICATION LINK</span>
-                            </span>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">UKMT</div>
-                        <h3 class="cert-grid-name">Junior Maths Challenge</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/osgoogle.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/osgoogle.png" alt="Google's Using the OS with Python">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learned to use Python for automating OS-level tasks, such as managing file systems and monitoring processes, to streamline data workflows.</p>
-                            <a href="https://www.coursera.org/verify/OS6HEA3VNAQX" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">GOOGLE</div>
-                        <h3 class="cert-grid-name">Using the OS with Python</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/mspythonfunds.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/mspythonfunds.png" alt="Microsoft's Python Fundamentals">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learnt about the fundmentals of Python through graded assignments and hands-on labs.</p>
-                            <a href="https://www.coursera.org/verify/3LMSQTCCCY1V" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">MICROSOFT</div>
-                        <h3 class="cert-grid-name">Python Fundamentals</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/CS50X.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/CS50X.png" alt="Harvard's CS50X">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learnt about C, memory, data structures, Python, SQL, HTML, CSS, JS and Flask.</p>
-                            <a href="https://cs50.harvard.edu/certificates/507ce9c2-5e9e-4ac2-87f1-1ba1f2c19e7a" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">HARVARD</div>
-                        <h3 class="cert-grid-name">CS50X</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/CS50P.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/CS50P.png" alt="Harvard's CS50P">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learnt about functions, loops, expection handling, libraries, unit tests, I/O, regex and lots more.</p>
-                            <a href="https://cs50.harvard.edu/certificates/01234a75-c3ce-4950-9373-6d7c86464bd7" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">HARVARD</div>
-                        <h3 class="cert-grid-name">CS50P</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/CS50SQL.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/CS50SQL.png" alt="Harvard's CS50SQL">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learnt about querying, relating, viewing, writing, designing and so much more database infrastructure.</p>
-                            <a href="https://cs50.harvard.edu/certificates/e793ec1a-344f-405a-995d-53c5608ee884" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY_CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">HARVARD</div>
-                        <h3 class="cert-grid-name">CS50SQL</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/PY0101EN.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/PY0101EN.png" alt="IBM's PY0101EN">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learnt the Python basics and how to apply data structure loops for scalable Data Science operations.</p>
-                            <a href="https://courses.cognitiveclass.ai/certificates/25cd93a0a4d94a308160664305c894aa" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY_CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">IBM</div>
-                        <h3 class="cert-grid-name">PY0101EN</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/DA0101ENpng')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/DA0101EN.png" alt="IBM's DA0101EN">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learnt how to use Pandas, Numpy and Scikit-Learn to prepare, clean, manipulate tabular arrays and build active machine learning frameworks.</p>
-                            <a href="https://courses.cognitiveclass.ai/certificates/6a2e17158c134b14898b92599d850dc5" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY_CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">IBM</div>
-                        <h3 class="cert-grid-name">DA0101EN</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/ML0104EN.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/ML0104EN.png" alt="IBM's ML0104EN">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">In this course, I learnt about supervised and unsupervised learning optimization models, metric classifications, and mathematical linear regressions.</p>
-                            <a href="https://courses.cognitiveclass.ai/certificates/91d41f9bdfa14149af7d16544519a17e" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY_CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">IBM</div>
-                        <h3 class="cert-grid-name">ML0104EN</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/hrpython.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/hrpython.png" alt="HackerRank Python Basics">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">This algorithmic verification evaluation test was structured about OOP concepts, string processing transformations, and iteration matrices.</p>
-                            <a href="https://www.hackerrank.com/certificates/7ebca3f42d31" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY_CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">HACKERRANK</div>
-                        <h3 class="cert-grid-name">Python Basics</h3>
-                    </div>
-                </div>
-                
+    <main class="container hero">
+        <div class="hero-text">
+            <div class="wheel-container">
+                <div class="wheel" id="title-wheel">
+                    <div class="title" style="--i: 0;">AI Developer</div>
+                    <div class="title" style="--i: 1;">Machine Learning</div>
+                    <div class="title" style="--i: 2;">Python Expert</div>
+                    <div class="title" style="--i: 3;">Full-Stack Dev</div>
+                    <div class="title" style="--i: 4;">Neural Networks</div>
                     
-                <div class="cert-grid-card" data-category="coding" onclick="openZoom('certificates/hrsql.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/hrsql.png" alt="HackerRank SQL Basics">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">This test was about simple queries, aggregators and relationships.</p>
-                            <a href="https://www.hackerrank.com/certificates/72d89a9f8509" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">HACKERRANK</div>
-                        <h3 class="cert-grid-name">SQL Basics</h3>
-                    </div>
                 </div>
-
-                
-                <div class="cert-grid-card" data-category="piano" onclick="openZoom('certificates/grade5piano.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade5piano.png" alt="ABRSM Grade 5 Piano">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Practical Grade in Piano.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0004114972&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 5 Piano</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="piano" onclick="openZoom('certificates/grade4piano.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade4piano.png" alt="ABRSM Grade 4 Piano">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Practical Grade in Piano.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0003133927&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 4 Piano</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="piano" onclick="openZoom('certificates/grade3piano.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade3piano.png" alt="ABRSM Grade 3 Piano">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Practical Grade in Piano.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0002582964&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 3 Piano</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="piano" onclick="openZoom('certificates/grade2piano.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade2piano.png" alt="ABRSM Grade 2 Piano">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Practical Grade in Piano.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0002272412&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 2 Piano</h3>
-                    </div>
-                </div>
-
-                    
-                <div class="cert-grid-card" data-category="piano" onclick="openZoom('certificates/grade1piano.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade1piano.png" alt="ABRSM Grade 1 Piano">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Performance Grade in Piano.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0002176201&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 1 Piano</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="theory" onclick="openZoom('certificates/grade5mt.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade5mt.png" alt="ABRSM Grade 5 Music Theory">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Digital Grade in Music Theory.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0004562599&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 5 Music Theory</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="theory" onclick="openZoom('certificates/grade4mt.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade4mt.png" alt="ABRSM Grade 4 Music Theory">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Digital Grade in Music Theory.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0004226544&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 4 Music Theory</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="theory" onclick="openZoom('certificates/grade3mt.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade3mt.png" alt="ABRSM Grade 3 Music Theory">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Digital Grade in Music Theory.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0002848480&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 3 Music Theory</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="theory" onclick="openZoom('certificates/grade2mt.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade2mt.png" alt="ABRSM Grade 2 Music Theory">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Digital Grade in Music Theory.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0002605282&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 2 Music Theory</h3>
-                    </div>
-                </div>
-
-                
-                <div class="cert-grid-card" data-category="theory" onclick="openZoom('certificates/grade1mt.png')">
-                    <div class="cert-img-frame">
-                        <img src="certificates/grade1mt.png" alt="ABRSM Grade 1 Music Theory">
-                        <div class="cert-overlay">
-                            <p class="cert-grid-desc">ABRSM Digital Grade in Music Theory.</p>
-                            <a href="https://portal.abrsm.org/validate?certificateNumber=0002532876&contactId=006EU381" target="_blank" class="cert-verify-link mono">
-                                <span>VERIFY CREDENTIAL</span>
-                                <i data-lucide="arrow-up-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cert-grid-info">
-                        <div class="cert-grid-meta mono">ABRSM</div>
-                        <h3 class="cert-grid-name">Grade 1 Music Theory</h3>
-                    </div>
-                </div>
-
             </div>
 
+            <p class="description">
+                I am a Machine Learning enthusiast and love to use Python along with Pandas, Numpy, Scikit-Learn and TensorFlow to build <strong>real-world</strong> ML models.
+            </p>
 
-
+            <div class="home-links">
+                <a href="projects.html" class="verify-link">Browse Work</a>
+                <a href="certificates.html" class="verify-link">Browse Credentials</a>
             </div>
-        </section>
+            
+        </div>
         
-        <section id="contact" class="section-wrapper">
-            <h2 class="section-title">Get In Touch.</h2>
-
-            
-            <div class="contact-grid">
-                
-                
-                <a href="mailto:aarush.b.naik@gmail.com" class="contact-card">
-                    <div class="contact-icon-box">
-                        
-                        <i data-lucide="mail"></i>
-                    </div>
-                    <div class="contact-info">
-                        <span class="contact-label mono">mail</span>
-                        <span class="contact-value">aarush.b.naik@gmail.com</span>
-                    </div>
-                </a>
-
-                
-                <a href="https://github.com/AarushCoding" target="_blank" class="contact-card">
-                    <div class="contact-icon-box">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
-                            <path d="M9 18c-4.51 2-5-2-7-2"></path>
-                        </svg>
-                    </div>
-                    <div class="contact-info">
-                        <span class="contact-label mono">GitHub</span>
-                        <span class="contact-value">AarushCoding</span>
-                    </div>
-                </a>
-
-               
-
-            </div>
-
-        </section>
-
-
-
-
+        
     </main>
 
-    
-    <div id="certModal" class="modal-overlay" onclick="closeZoom()">
-        
-        <button class="modal-close mono">Close</button>
-        
-        <img id="modalImg" src="" alt="Zoomed In Certificate View">
-    </div>
-
-  
-  <script src="https://unpkg.com/lucide"></script>
-  <script>
-    lucide.createIcons();
-    function filterCerts(category, event) {
-
-        const buttons = document.querySelectorAll('.filter-btn');
-        buttons.forEach(btn => btn.classList.remove('active'));
-        event.currentTarget.classList.add('active');
-
-
-        const cards = document.querySelectorAll('.cert-grid-card');
-        cards.forEach(card => {
-            const cardCategory = card.getAttribute('data-category');
-            if (category === 'all' || cardCategory === category) {
-                card.classList.remove('hidden');
-            } else {
-                card.classList.add('hidden');
-            }
-        });
-    }
-
-    function filterCerts(category, event) {
-        const buttons = document.querySelectorAll('.filter-btn');
-        buttons.forEach(btn => btn.classList.remove('active'));
-        event.currentTarget.classList.add('active');
-
-        const cards = document.querySelectorAll('.cert-grid-card');
-        cards.forEach(card => {
-            const cardCategory = card.getAttribute('data-category');
-            if (category === 'all' || cardCategory === category) {
-                card.classList.remove('hidden');
-            } else {
-                card.classList.add('hidden');
-            }
-        });
-    }
-
-    function openZoom(imageSrc) {
-        const modal = document.getElementById('certModal');
-        const modalImg = document.getElementById('modalImg');
-        
-        modalImg.src = imageSrc;
-        modal.classList.add('active');
-    }
-
-    function closeZoom() {
-        const modal = document.getElementById('certModal');
-        modal.classList.remove('active');
-    }
-    
-
-  </script>
+    <script src="script.js"></script>
 </body>
 </html>
